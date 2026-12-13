@@ -55,12 +55,20 @@ Here are some ideas to get you started:
       alt="Fractalens"
     />
   </a>
-
+  
   <a href="https://github.com/LouisDunocq/Application-gestion-cabinet-medical">
     <img
       width="49%"
       src="https://github-stats-extended.vercel.app/api/pin/?username=LouisDunocq&repo=Application-gestion-cabinet-medical&theme=tokyonight&bg_color=080711&border_color=16287e&title_color=f8f9fa&text_color=94a3b8"
       alt="Application-gestion-cabinet-medical"
+    />
+  </a>
+
+  <a href="https://github.com/LouisDunocq/PacMan">
+    <img
+      width="49%"
+      src="https://github-stats-extended.vercel.app/api/pin/?username=LouisDunocq&repo=PacMan&theme=tokyonight&bg_color=080711&border_color=16287e&title_color=f8f9fa&text_color=94a3b8"
+      alt="Pacman"
     />
   </a>
 </p>
